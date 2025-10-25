@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Yuting Zhang</title>
+    <meta name="description" content="Curriculum Vitae of Yuting Zhang, PhD student at University of Washington. Academic background, research experience, and publications in psycholinguistics and neurolinguistics.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="CV - Yuting Zhang">
+    <meta property="og:description" content="Academic CV of Yuting Zhang, PhD student studying psycholinguistics and neurolinguistics.">
+    <meta property="og:image" content="images/og-image.png">
+    <meta property="og:url" content="https://yutingzhang.github.io/cv.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <style>
+        .cv-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .cv-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding: 2rem 0;
+            background: var(--background-light);
+            border-radius: 12px;
+        }
+        
+        .cv-pdf-viewer {
+            width: 100%;
+            height: 800px;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        
+        .cv-download {
+            text-align: center;
+            margin: 2rem 0;
+        }
+        
+        .cv-fallback {
+            text-align: center;
+            padding: 3rem;
+            background: var(--background-light);
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+        
+        .last-updated {
+            text-align: center;
+            color: var(--text-light);
+            font-style: italic;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .cv-container {
+                padding: 1rem;
+            }
+            
+            .cv-pdf-viewer {
+                height: 600px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="skip-link" style="position: absolute; top: -40px; left: 6px; background: #4C51BF; color: white; padding: 8px; text-decoration: none; border-radius: 4px; z-index: 10000;">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand">Yuting Zhang</a>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">☰</button>
+            <ul class="navbar-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="cv.html" class="active">CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- CV Header -->
+        <section class="cv-header" style="margin-top: 80px;">
+            <div class="container">
+                <h1 style="font-size: 3rem; margin-bottom: 1rem;">Curriculum Vitae</h1>
+                <p style="font-size: 1.2rem; color: var(--text-secondary);">
+                    A comprehensive overview of my academic background, research experience, and scholarly contributions.
+                </p>
+            </div>
+        </section>
+
+        <!-- CV Content -->
+        <section class="section">
+            <div class="cv-container">
+                <!-- Download Button -->
+                <div class="cv-download">
+                    <a href="documents/cv-placeholder.pdf" class="btn btn-primary" target="_blank" download>
+                        📄 Download CV (PDF)
+                    </a>
+                </div>
+
+                <!-- PDF Viewer -->
+                <div class="cv-pdf-container">
+                    <object 
+                        data="documents/cv-placeholder.pdf" 
+                        type="application/pdf" 
+                        class="cv-pdf-viewer"
+                        aria-label="CV PDF viewer"
+                    >
+                        <div class="cv-fallback">
+                            <h3>PDF Viewer Not Supported</h3>
+                            <p>Your browser doesn't support embedded PDF viewing. Please download the CV to view it.</p>
+                            <a href="documents/cv-placeholder.pdf" class="btn btn-primary" target="_blank" download>
+                                📄 Download CV (PDF)
+                            </a>
+                        </div>
+                    </object>
+                </div>
+
+                <!-- CV Summary -->
+                <div class="cv-summary" style="margin: 3rem 0;">
+                    <h2 style="text-align: center; margin-bottom: 2rem;">CV Summary</h2>
+                    <div class="grid grid-2" style="gap: 2rem;">
+                        <div class="card">
+                            <h3 style="color: var(--accent-color); margin-bottom: 1rem;">📚 Education</h3>
+                            <ul style="line-height: 1.8;">
+                                <li><strong>Ph.D. in Linguistics</strong><br>
+                                    University of Washington<br>
+                                    Expected 2026</li>
+                                <li><strong>M.A. in Linguistics</strong><br>
+                                    University of Washington<br>
+                                    2022</li>
+                                <li><strong>B.A. in Psychology & Linguistics</strong><br>
+                                    [University Name]<br>
+                                    2020</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h3 style="color: var(--accent-color); margin-bottom: 1rem;">🏆 Awards & Honors</h3>
+                            <ul style="line-height: 1.8;">
+                                <li><strong>NSF Graduate Research Fellowship</strong><br>
+                                    National Science Foundation<br>
+                                    2024</li>
+                                <li><strong>Outstanding Teaching Assistant Award</strong><br>
+                                    University of Washington<br>
+                                    2023</li>
+                                <li><strong>Graduate Student Research Award</strong><br>
+                                    UW Linguistics Department<br>
+                                    2022</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h3 style="color: var(--accent-color); margin-bottom: 1rem;">🔬 Research Experience</h3>
+                            <ul style="line-height: 1.8;">
+                                <li><strong>Graduate Research Assistant</strong><br>
+                                    Language & Cognition Lab<br>
+                                    2021-Present</li>
+                                <li><strong>MEG Lab Research Assistant</strong><br>
+                                    UW Institute for Learning & Brain Sciences<br>
+                                    2022-Present</li>
+                                <li><strong>Research Intern</strong><br>
+                                    [Previous Research Experience]<br>
+                                    2020-2021</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h3 style="color: var(--accent-color); margin-bottom: 1rem;">📊 Publication Metrics</h3>
+                            <ul style="line-height: 1.8;">
+                                <li><strong>Peer-reviewed Publications:</strong> 8</li>
+                                <li><strong>Conference Presentations:</strong> 12</li>
+                                <li><strong>Invited Talks:</strong> 3</li>
+                                <li><strong>Citations:</strong> 156</li>
+                                <li><strong>h-index:</strong> 6</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="cv-quick-links" style="text-align: center; margin: 3rem 0;">
+                    <h2 style="margin-bottom: 2rem;">Quick Links</h2>
+                    <div class="grid grid-3" style="gap: 1rem;">
+                        <a href="publications.html" class="btn btn-secondary">📚 View Publications</a>
+                        <a href="research.html" class="btn btn-secondary">🔬 Research Projects</a>
+                        <a href="contact.html" class="btn btn-secondary">📧 Contact Information</a>
+                    </div>
+                </div>
+
+                <!-- Last Updated -->
+                <div class="last-updated">
+                    <p>Last updated: January 2025</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Yuting Zhang. All rights reserved.</p>
+                <p>PhD Student | University of Washington | Department of Linguistics</p>
+                <p>Last updated: January 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

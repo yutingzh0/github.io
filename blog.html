@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Yuting Zhang</title>
+    <meta name="description" content="Blog posts about psycholinguistics, neurolinguistics, sign language research, ADHD in academia, and productivity tips by Yuting Zhang.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Blog - Yuting Zhang">
+    <meta property="og:description" content="Research insights, academic productivity tips, and discussions about psycholinguistics and sign language studies.">
+    <meta property="og:image" content="images/og-image.png">
+    <meta property="og:url" content="https://yutingzhang.github.io/blog.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/blog.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "Yuting Zhang's Academic Blog",
+        "description": "Research insights on psycholinguistics, neurolinguistics, and sign language studies",
+        "url": "https://yutingzhang.github.io/blog.html",
+        "author": {
+            "@type": "Person",
+            "name": "Yuting Zhang"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="skip-link" style="position: absolute; top: -40px; left: 6px; background: #4C51BF; color: white; padding: 8px; text-decoration: none; border-radius: 4px; z-index: 10000;">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand">Yuting Zhang</a>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">☰</button>
+            <ul class="navbar-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Blog Header -->
+        <section class="blog-header" style="padding: 6rem 0 3rem; background: var(--background-light); margin-top: 80px;">
+            <div class="container">
+                <h1 class="blog-title">Academic Blog</h1>
+                <p class="blog-subtitle">
+                    Thoughts on psycholinguistics, neurolinguistics, sign language research, and navigating academia with ADHD.
+                </p>
+            </div>
+        </section>
+
+        <!-- Blog Search -->
+        <section class="section" style="padding: 2rem 0; background: var(--background);">
+            <div class="container">
+                <div class="blog-search">
+                    <input type="text" class="search-input" placeholder="Search blog posts..." aria-label="Search blog posts">
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Filters -->
+        <section class="section" style="padding: 1rem 0; background: var(--background);">
+            <div class="container">
+                <div class="blog-filters">
+                    <button class="filter-btn active" data-filter="all">All Posts</button>
+                    <button class="filter-btn" data-filter="research-notes">Research Notes</button>
+                    <button class="filter-btn" data-filter="adhd-academia">ADHD in Academia</button>
+                    <button class="filter-btn" data-filter="sign-linguistics">Sign Linguistics</button>
+                    <button class="filter-btn" data-filter="productivity">Productivity Tips</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Posts Grid -->
+        <section class="section" id="blog-posts">
+            <div class="container">
+                <div class="blog-posts-grid">
+                    <!-- Blog Post 1 -->
+                    <article class="blog-post-card animate-on-scroll" data-category="adhd-academia" data-searchable>
+                        <div class="post-thumbnail">
+                            <img src="images/placeholders/blog-thumbnail-template.jpg" alt="ADHD-Friendly Research Strategies" loading="lazy">
+                            <span class="post-category">ADHD in Academia</span>
+                        </div>
+                        <div class="post-content">
+                            <h2 class="post-title">5 ADHD-Friendly Research Strategies That Actually Work</h2>
+                            <p class="post-excerpt">
+                                After years of struggling with traditional academic productivity methods, I've discovered what actually works for neurodivergent researchers. Here are five evidence-based strategies that have transformed my research process.
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date">📅 January 15, 2025</span>
+                                <span class="post-read-time">⏱️ 8 min read</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Blog Post 2 -->
+                    <article class="blog-post-card animate-on-scroll" data-category="sign-linguistics" data-searchable>
+                        <div class="post-thumbnail">
+                            <img src="images/placeholders/blog-thumbnail-template.jpg" alt="Critical Period Effects" loading="lazy">
+                            <span class="post-category">Sign Linguistics</span>
+                        </div>
+                        <div class="post-content">
+                            <h2 class="post-title">Understanding Critical Period Effects in L1 Acquisition</h2>
+                            <p class="post-excerpt">
+                                What happens when someone learns their first language later in life? Recent research on sign language acquisition reveals fascinating insights about brain plasticity and the fundamental nature of language learning.
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date">📅 January 8, 2025</span>
+                                <span class="post-read-time">⏱️ 12 min read</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Blog Post 3 -->
+                    <article class="blog-post-card animate-on-scroll" data-category="research-notes" data-searchable>
+                        <div class="post-thumbnail">
+                            <img src="images/placeholders/blog-thumbnail-template.jpg" alt="MEG Research Journey" loading="lazy">
+                            <span class="post-category">Research Notes</span>
+                        </div>
+                        <div class="post-content">
+                            <h2 class="post-title">My Journey as a Fourth-Year PhD Student</h2>
+                            <p class="post-excerpt">
+                                Reflections on four years of doctoral research, from initial uncertainties to groundbreaking discoveries about sign language processing. What I've learned about research, resilience, and the importance of community.
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date">📅 December 20, 2024</span>
+                                <span class="post-read-time">⏱️ 10 min read</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Blog Post 4 -->
+                    <article class="blog-post-card animate-on-scroll" data-category="productivity" data-searchable>
+                        <div class="post-thumbnail">
+                            <img src="images/placeholders/blog-thumbnail-template.jpg" alt="Academic Writing Tips" loading="lazy">
+                            <span class="post-category">Productivity Tips</span>
+                        </div>
+                        <div class="post-content">
+                            <h2 class="post-title">The Pomodoro Technique for Academic Writing: A Neurodivergent Perspective</h2>
+                            <p class="post-excerpt">
+                                How I adapted the classic Pomodoro Technique for academic writing with ADHD. Includes modifications for hyperfocus, task switching, and maintaining momentum across writing sessions.
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date">📅 December 10, 2024</span>
+                                <span class="post-read-time">⏱️ 6 min read</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Blog Post 5 -->
+                    <article class="blog-post-card animate-on-scroll" data-category="research-notes" data-searchable>
+                        <div class="post-thumbnail">
+                            <img src="images/placeholders/blog-thumbnail-template.jpg" alt="MEG Data Analysis" loading="lazy">
+                            <span class="post-category">Research Notes</span>
+                        </div>
+                        <div class="post-content">
+                            <h2 class="post-title">Analyzing MEG Data: Lessons from the Trenches</h2>
+                            <p class="post-excerpt">
+                                Practical tips and hard-won wisdom from analyzing magnetoencephalography data. What I wish someone had told me before I started, and the resources that actually helped.
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date">📅 November 28, 2024</span>
+                                <span class="post-read-time">⏱️ 15 min read</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Blog Post 6 -->
+                    <article class="blog-post-card animate-on-scroll" data-category="adhd-academia" data-searchable>
+                        <div class="post-thumbnail">
+                            <img src="images/placeholders/blog-thumbnail-template.jpg" alt="Conference Presentation Tips" loading="lazy">
+                            <span class="post-category">ADHD in Academia</span>
+                        </div>
+                        <div class="post-content">
+                            <h2 class="post-title">Presenting at Academic Conferences with ADHD</h2>
+                            <p class="post-excerpt">
+                                Strategies for managing conference presentations when you have ADHD. From preparation techniques to handling Q&A sessions and networking events.
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date">📅 November 15, 2024</span>
+                                <span class="post-read-time">⏱️ 9 min read</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="section" style="background: var(--background-light); padding: 3rem 0;">
+            <div class="container" style="text-align: center; max-width: 600px;">
+                <h2 style="margin-bottom: 1rem;">Stay Updated</h2>
+                <p style="margin-bottom: 2rem;">
+                    Subscribe to get notified about new blog posts, research updates, and academic insights delivered to your inbox.
+                </p>
+                <form class="newsletter-form" style="display: flex; gap: 1rem; max-width: 400px; margin: 0 auto;">
+                    <input type="email" placeholder="Enter your email address" style="flex: 1; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 8px; font-size: 1rem;" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <p style="font-size: 0.9rem; color: var(--text-light); margin-top: 1rem;">
+                    No spam, unsubscribe anytime. Privacy respected.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Yuting Zhang. All rights reserved.</p>
+                <p>PhD Student | University of Washington | Department of Linguistics</p>
+                <p>Last updated: January 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
